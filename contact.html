@@ -92,7 +92,7 @@
         </div>
 
         <div class="contact-form">
-          <form>
+          <form id="contact-form">
             <div class="form-group">
               <label for="name">Full Name</label>
               <input type="text" id="name" name="name" placeholder="John Doe" required />
@@ -121,7 +121,7 @@
             </div>
             <div class="form-group">
               <label for="message">Message</label>
-              <textarea id="message" name="message" placeholder="Tell us about your connectivity needs..."></textarea>
+              <textarea id="message" name="message" placeholder="Tell us about your connectivity needs..." required></textarea>
             </div>
             <div class="form-check">
               <input type="checkbox" id="terms" name="terms" required />
@@ -129,7 +129,8 @@
                 I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
               </label>
             </div>
-            <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+            <button type="submit" class="btn btn-primary" style="width:100%;"><i class="fa-brands fa-whatsapp"></i> Send Message</button>
+            <p id="form-status" role="status" style="margin-top:12px; color:var(--text-muted); font-size:.9rem;"></p>
           </form>
         </div>
       </div>
@@ -167,6 +168,43 @@
       </div>
     </div>
   </footer>
+
+
+  <script>
+    (function () {
+      const form = document.getElementById('contact-form');
+      if (!form) return;
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        if (!form.reportValidity()) return;
+
+        const data = new FormData(form);
+        const message = [
+          'Hello STARNET, I would like to make an enquiry.',
+          '',
+          'Full Name: ' + (data.get('name') || ''),
+          'Email Address: ' + (data.get('email') || ''),
+          'Phone Number: ' + (data.get('phone') || 'Not provided'),
+          'Business Name: ' + (data.get('business') || 'Not provided'),
+          'Service Interested In: ' + (data.get('service') || 'Not selected'),
+          '',
+          'Message:',
+          data.get('message') || ''
+        ].join('\n');
+
+        const whatsappLink = 'https://wa.me/2349039211380?text=' + encodeURIComponent(message);
+        const status = document.getElementById('form-status');
+
+        if (status) {
+          status.textContent = 'Opening WhatsApp with your enquiry. Please press Send in WhatsApp to deliver it to STARNET.';
+        }
+
+        window.open(whatsappLink, '_blank', 'noopener,noreferrer');
+      });
+    })();
+  </script>
 
   <script src="js/main.js"></script>
 </body>
