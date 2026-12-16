@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | STARNET Smart WiFi Business</title>
+  <meta name="description" content="STARNET Smart WiFi business internet services — Business WiFi, Cloud Connectivity, Network Security, and IT Support plans." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    /* Services page refresh — scoped to this page only */
+    body.services-page { background:#f5f8fc; color:#14243a; }
+    .services-page .mesh-bg { opacity:.18; }
+    .services-page .services-hero {
+      position:relative; overflow:hidden; padding:100px 0 92px;
+      color:#fff; text-align:center;
+      background:radial-gradient(circle at 15% 20%,rgba(39,190,137,.28),transparent 30%),
+                 radial-gradient(circle at 85% 80%,rgba(49,130,246,.25),transparent 32%),
+                 linear-gradient(130deg,#071d32 0%,#0b3450 55%,#087d68 100%);
+    }
+    .services-page .services-hero:after {
+      content:""; position:absolute; width:420px;height:420px;border:1px solid rgba(255,255,255,.12);
+      border-radius:50%; right:-130px;top:-210px; box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 90px rgba(255,255,255,.02);
+    }
+    .services-page .hero-kicker { display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border:1px solid rgba(255,255,255,.22);border-radius:30px;background:rgba(255,255,255,.08);font-size:.78rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px; }
+    .services-page .services-hero h1 { color:#fff;font-size:clamp(2.5rem,5vw,4.2rem);line-height:1.08;font-weight:900;letter-spacing:-1.8px;margin:0 auto 18px; }
+    .services-page .services-hero p { max-width:690px;margin:0 auto;color:rgba(255,255,255,.78);font-size:1.08rem;line-height:1.8; }
+    .services-page .section { padding:76px 0; }
+    .services-page .section-heading { max-width:700px;margin:0 auto 38px;text-align:center; }
+    .services-page .eyebrow { color:#07966e;font-size:.75rem;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;margin-bottom:12px; }
+    .services-page .section-heading h2 { color:#10243b;font-size:clamp(1.8rem,3vw,2.55rem);font-weight:850;letter-spacing:-.8px;margin:0 0 12px; }
+    .services-page .section-heading p { color:#68788b;line-height:1.75;margin:0; }
+    .services-page .service-grid { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px; }
+    .services-page .service-card { background:#fff;border:1px solid #e7edf3;border-radius:18px;padding:27px 22px;box-shadow:0 12px 34px rgba(18,43,70,.045);transition:transform .25s,box-shadow .25s; }
+    .services-page .service-card:hover { transform:translateY(-6px);box-shadow:0 18px 38px rgba(18,43,70,.10); }
+    .services-page .service-icon { width:52px;height:52px;display:grid;place-items:center;border-radius:15px;background:#e9f8f2;color:#07966e;font-size:1.25rem;margin-bottom:19px; }
+    .services-page .service-card h3 { color:#122840;font-size:1.04rem;margin:0 0 10px;font-weight:800; }
+    .services-page .service-card p { color:#718094;font-size:.9rem;line-height:1.7;margin:0; }
+    .services-page .plans-section { background:linear-gradient(180deg,#f5f8fc 0%,#edf4f8 100%); }
+    .services-page .data-plans { max-width:1000px;margin:0 auto;background:#fff;border:1px solid #e5edf3;border-radius:24px;padding:clamp(24px,4vw,42px);box-shadow:0 22px 65px rgba(17,43,68,.09); }
+    .services-page .plans-top { display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-bottom:26px; }
+    .services-page .plans-top h2 { color:#10243b;font-size:clamp(1.45rem,3vw,2rem);font-weight:900;letter-spacing:-.6px;margin:0 0 8px; }
+    .services-page .plans-top p { color:#718094;margin:0;line-height:1.6; }
+    .services-page .plan-phone { display:inline-flex;align-items:center;gap:8px;color:#078b67;background:#e9f8f2;padding:11px 15px;border-radius:12px;font-weight:800;text-decoration:none;white-space:nowrap; }
+    .services-page .payment-note { display:flex;align-items:center;gap:10px;background:#f6f9fc;border:1px solid #e9eff5;color:#53657a;padding:13px 15px;border-radius:12px;font-size:.9rem;margin:0 0 20px; }
+    .services-page .payment-note i { color:#07966e; }
+    .services-page .plan-table-wrap { overflow-x:auto;border:1px solid #e8eef4;border-radius:14px; }
+    .services-page .plan-table { width:100%;border-collapse:collapse;min-width:520px; }
+    .services-page .plan-table th { background:#102b43;color:#fff;text-align:left;padding:16px 20px;font-size:.78rem;letter-spacing:.8px;text-transform:uppercase; }
+    .services-page .plan-table td { padding:17px 20px;border-bottom:1px solid #edf1f5;color:#34465a;font-weight:600; }
+    .services-page .plan-table tbody tr:last-child td { border-bottom:0; }
+    .services-page .plan-table tbody tr:hover { background:#f7fbf9; }
+    .services-page .plan-table td a { display:inline-flex;align-items:center;justify-content:center;min-width:100px;padding:9px 15px;border-radius:9px;background:#e8f7f1;color:#07865f;text-decoration:none;font-weight:900;transition:.2s; }
+    .services-page .plan-table td a:hover { background:#078b67;color:#fff;transform:translateY(-1px); }
+    .services-page .plan-instruction { color:#738196;font-size:.85rem;text-align:center;margin:17px 0 0; }
+    .services-page .plan-instruction i { color:#07966e;margin-right:6px; }
+    .services-page .cta { position:relative;overflow:hidden;padding:68px 0;background:linear-gradient(120deg,#09253d,#087b63); }
+    .services-page .cta-content { max-width:760px;margin:auto;text-align:center; }
+    .services-page .cta h2 { color:#fff;font-size:clamp(1.8rem,3vw,2.5rem);font-weight:900;margin:0 0 12px; }
+    .services-page .cta p { color:rgba(255,255,255,.76);line-height:1.75;margin:0 auto 25px;max-width:590px; }
+    .services-page .cta-actions { display:flex;justify-content:center;gap:12px;flex-wrap:wrap; }
+    .services-page .cta .btn { border-radius:10px;padding:13px 21px;font-weight:800;text-decoration:none; }
+    .services-page .cta .btn-primary { background:#fff;color:#087b63;border:1px solid #fff; }
+    .services-page .cta .btn-outline { color:#fff;border:1px solid rgba(255,255,255,.55);background:transparent; }
+    @media(max-width:900px) { .services-page .service-grid{grid-template-columns:repeat(2,minmax(0,1fr));} }
+    @media(max-width:600px) {
+      .services-page .services-hero{padding:76px 0 70px;}
+      .services-page .services-hero p{font-size:.96rem;padding:0 8px;}
+      .services-page .section{padding:56px 0;}
+      .services-page .service-grid{grid-template-columns:1fr;gap:13px;}
+      .services-page .service-card{padding:22px;}
+      .services-page .plans-top{display:block;}
+      .services-page .plan-phone{margin-top:16px;}
+      .services-page .data-plans{border-radius:17px;}
+      .services-page .plan-table th,.services-page .plan-table td{padding:14px 13px;}
+    }
+  </style>
+
+</head>
+<body class="services-page">
+
+  <div class="mesh-bg"></div>
+
+  <div class="top-bar">
+    <div class="left">
+      <div><i class="fa-solid fa-phone"></i> +234 09039211380</div>
+      <div><i class="fa-solid fa-envelope"></i> go.smartnetwork@gmail.com</div>
+    </div>
+    <div class="right">
+      <div><i class="fa-solid fa-clock"></i> Mon - Fri: 8am - 6pm</div>
+      <div><i class="fa-solid fa-location-dot"></i> Lagos, Nigeria</div>
+    </div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-mark">S</div>
+        <span>STARNET</span>
+      </a>
+      <button class="mobile-toggle" id="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link active">Services</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary btn-small nav-btn">Get Connected</a>
+    </div>
+  </nav>
+
+  <section class="services-hero">
+    <div class="container">
+      <div class="hero-kicker"><i class="fa-solid fa-wifi"></i> STARNET connectivity</div>
+      <h1>Reliable Internet.<br>Built Around You.</h1>
+      <p>Stay connected with dependable WiFi and flexible data packages for homes, teams and businesses. Choose a plan that works for you and get online with ease.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <div class="eyebrow">What we offer</div>
+        <h2>Connectivity made simple</h2>
+        <p>From everyday browsing to business operations, STARNET helps keep your people and devices connected.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-wifi"></i></div>
+          <h3>Business & Home WiFi</h3>
+          <p>Convenient wireless internet access for homes, offices, shops and shared spaces.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-cloud"></i></div>
+          <h3>Always-on Connectivity</h3>
+          <p>Internet access to support online work, communication, learning and daily browsing.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Network Protection</h3>
+          <p>Practical network setup guidance to help keep connected devices and access organised.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-headset"></i></div>
+          <h3>Technical Support</h3>
+          <p>Get assistance with connection enquiries, plan selection and basic connectivity issues.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section plans-section">
+    <div class="container">
+      <div class="section-heading">
+        <div class="eyebrow">Simple. Flexible. Affordable.</div>
+        <h2>Choose your data plan</h2>
+        <p>Select a package below. Tap the price to start your order directly on WhatsApp.</p>
+      </div>
+      <div class="data-plans reveal">
+        <div class="plans-top">
+          <div>
+            <h2>SMART NETWORK DATA PLANS</h2>
+            <p>Flexible packages to keep you connected.</p>
+          </div>
+          <a class="plan-phone" href="tel:+2349039211380"><i class="fa-solid fa-phone"></i> 0903 921 1380</a>
+        </div>
+        <p class="payment-note"><i class="fa-solid fa-circle-info"></i> Payment via OPay. Send your proof of payment on WhatsApp after payment.</p>
+        <div class="plan-table-wrap">
+          <table class="plan-table">
+            <thead>
+              <tr>
+                <th>Plan</th>
+                <th>Validity</th>
+                <th>Price · Tap to buy</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Daily</td>
+                <td>24 Hours</td>
+                <td><a href="https://wa.me/2349039211380?text=I%20want%20to%20buy%20the%20Daily%20plan">₦1,500</a></td>
+              </tr>
+              <tr>
+                <td>3 Days</td>
+                <td>3 Days</td>
+                <td><a href="https://wa.me/2349039211380?text=I%20want%20to%20buy%20the%203%20Days%20plan">₦1,500</a></td>
+              </tr>
+              <tr>
+                <td>Weekly</td>
+                <td>7 Days</td>
+                <td><a href="https://wa.me/2349039211380?text=I%20want%20to%20buy%20the%20Weekly%20plan">₦3,000</a></td>
+              </tr>
+              <tr>
+                <td>14 Days</td>
+                <td>14 Days</td>
+                <td><a href="https://wa.me/2349039211380?text=I%20want%20to%20buy%20the%2014%20Days%20plan">₦5,500</a></td>
+              </tr>
+              <tr>
+                <td>Monthly</td>
+                <td>30 Days</td>
+                <td><a href="https://wa.me/2349039211380?text=I%20want%20to%20buy%20the%20Monthly%20plan">₦10,000</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="plan-instruction"><i class="fa-brands fa-whatsapp"></i> Tap your preferred price to order through WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+  <section class="cta reveal">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Need a Custom Plan?</h2>
+        <p>Tell us about your business and we'll design a connectivity package that fits your needs and budget.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+          <a href="tel:+23409039211380" class="btn btn-outline">Call +234 09039211380</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand reveal">
+          <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.5rem;">
+            <div class="logo-mark">S</div>
+            <span>STARNET</span>
+          </div>
+          <p>Smart WiFi solutions for modern businesses. Fast, secure, and reliable connectivity you can count on.</p>
+          <div class="socials">
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col reveal">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Business WiFi</a></li>
+            <li><a href="services.html">Cloud Connectivity</a></li>
+            <li><a href="services.html">Network Security</a></li>
+            <li><a href="services.html">Managed IT Support</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col reveal">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+23409039211380"><i class="fa-solid fa-phone" style="margin-right:0.5rem; color:var(--primary);"></i>+234 09039211380</a></li>
+            <li><a href="mailto:go.smartnetwork@gmail.com"><i class="fa-solid fa-envelope" style="margin-right:0.5rem; color:var(--primary);"></i>go.smartnetwork@gmail.com</a></li>
+            <li>Lagos, Nigeria</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom reveal">
+        <div>&copy; 2026 STARNET Smart WiFi Business. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
