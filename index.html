@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STARNET Smart WiFi | Reliable Internet & Network Solutions</title>
+  <meta name="description" content="STARNET Smart WiFi provides reliable internet, managed WiFi, network installation and support for homes and businesses." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    :root{--sn-ink:#101b2d;--sn-muted:#64748b;--sn-green:#16a36a;--sn-green-dark:#08784b;--sn-pale:#effaf4;--sn-line:#e5edf0}
+    html{scroll-behavior:smooth} body{color:var(--sn-ink);overflow-x:hidden}
+    .top-bar{font-size:.82rem}.top-bar .left,.top-bar .right{display:flex;gap:1.35rem;flex-wrap:wrap}
+    .navbar{backdrop-filter:blur(14px)}.nav-logo{font-weight:900;letter-spacing:.06em}.logo-mark{box-shadow:0 8px 20px #16a36a30}
+    .hero{position:relative;isolation:isolate;padding:clamp(5rem,9vw,8rem) 0;overflow:hidden;background:linear-gradient(120deg,#071a2b 0%,#0c2e3a 55%,#0b513e 100%);color:#fff}
+    .hero:before{content:"";position:absolute;z-index:-1;width:620px;height:620px;border:1px solid #ffffff18;border-radius:50%;right:-120px;top:-190px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff05}
+    .hero:after{content:"";position:absolute;z-index:-1;width:340px;height:340px;border-radius:50%;background:#16a36a30;filter:blur(80px);left:-100px;bottom:-160px}
+    .hero>.container{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:4rem}
+    .hero h1{font-size:clamp(2.6rem,5.3vw,4.7rem);line-height:1.06;letter-spacing:-.055em;max-width:760px;margin:.8rem 0 1.25rem;color:#fff}
+    .hero p{font-size:1.08rem;line-height:1.85;color:#d2e3e2;max-width:610px}
+    .hero .gradient-text{background:linear-gradient(90deg,#66e6a6,#b4f4d0);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero .btn-outline{border-color:#ffffff70;color:#fff}.hero .btn-outline:hover{background:#ffffff15}
+    .hero-badge{display:inline-flex;align-items:center;gap:.55rem;padding:.65rem .95rem;border:1px solid #ffffff30;border-radius:999px;background:#ffffff0d;color:#d9f9e8;font-size:.78rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+    .hero-actions{display:flex;gap:.85rem;flex-wrap:wrap;margin-top:2rem}.hero-actions .btn{padding:.95rem 1.35rem}
+    .hero-trust{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap;margin-top:2.2rem;color:#c4d8d7;font-size:.83rem}.hero-trust span{display:inline-flex;align-items:center;gap:.45rem}.hero-trust i{color:#70e6aa}
+    .hero-visual{position:relative;min-height:420px;display:grid;place-items:center}.hero-orbit{position:absolute;width:min(390px,85vw);aspect-ratio:1;border:1px solid #ffffff24;border-radius:50%;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff05}
+    .wifi-card{position:relative;z-index:2;width:min(390px,100%);padding:2rem;border:1px solid #ffffff30;border-radius:28px;background:linear-gradient(145deg,#ffffff20,#ffffff0a);box-shadow:0 30px 80px #0005;backdrop-filter:blur(18px);color:#fff}
+    .wifi-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:2rem}.wifi-status{display:inline-flex;align-items:center;gap:.45rem;padding:.4rem .65rem;border-radius:999px;background:#0c9b6240;color:#a8f3c9;font-size:.72rem;font-weight:700}.wifi-status:before{content:"";width:7px;height:7px;border-radius:50%;background:#69e5a3;box-shadow:0 0 12px #69e5a3}
+    .wifi-icon{display:grid;place-items:center;width:66px;height:66px;border-radius:20px;background:#4bd28c20;color:#80f0b1;font-size:1.8rem}.wifi-card h3{font-size:1.35rem;margin:0 0 .55rem;color:#fff}.wifi-card>p{font-size:.9rem;line-height:1.7;color:#d3e6e2;margin:0}
+    .wifi-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.8rem;padding-top:1.3rem;border-top:1px solid #ffffff25}.wifi-stats .stat{display:flex;flex-direction:column;gap:.25rem}.wifi-stats .num{font-size:1.25rem;font-weight:900;color:#fff}.wifi-stats .lbl{font-size:.7rem;color:#bfd4d0}
+    .floating-chip{position:absolute;z-index:3;display:flex;align-items:center;gap:.65rem;padding:.8rem 1rem;border:1px solid #ffffff35;border-radius:15px;background:#102f39;color:#fff;box-shadow:0 15px 35px #0003;font-size:.78rem;font-weight:700}.floating-chip i{color:#76e7a9;font-size:1rem}.chip-one{top:11%;right:-2%}.chip-two{bottom:10%;left:-3%}
+    .trust-strip{background:#fff;border-bottom:1px solid var(--sn-line);padding:1.35rem 0}.trust-strip .container{display:flex;justify-content:center;gap:clamp(1rem,5vw,4rem);flex-wrap:wrap}.trust-item{display:flex;align-items:center;gap:.6rem;color:#526274;font-size:.86rem;font-weight:700}.trust-item i{color:var(--sn-green);font-size:1.05rem}
+    .features,.services-preview,.testimonials{padding:clamp(4rem,7vw,6.5rem) 0}.section-header{max-width:700px;margin:0 auto 3rem;text-align:center}.section-header h2{font-size:clamp(2rem,3.5vw,2.8rem);letter-spacing:-.04em;margin-bottom:.8rem;color:var(--sn-ink)}.section-header p{color:var(--sn-muted);line-height:1.8}
+    .feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}.feature-card,.service-card,.testimonial-card{height:100%;border:1px solid var(--sn-line);border-radius:20px;background:#fff;padding:1.7rem;box-shadow:0 10px 30px #102b3d08;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}.feature-card:hover,.service-card:hover,.testimonial-card:hover{transform:translateY(-6px);border-color:#b7e8ce;box-shadow:0 20px 45px #102b3d12}
+    .feature-icon,.service-icon{display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:var(--sn-pale);color:var(--sn-green);font-size:1.35rem;margin-bottom:1.2rem}.feature-card h3,.service-card h3{font-size:1.08rem;margin:0 0 .65rem;color:var(--sn-ink)}.feature-card p,.service-card p{font-size:.91rem;line-height:1.75;color:var(--sn-muted);margin:0}
+    .services-preview{background:#f6faf8}.services-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem}.service-card{display:flex;flex-direction:column;align-items:flex-start}.service-card .btn{margin-top:auto;margin-top:1.35rem}.service-card .btn-outline{border-color:#c9d9d2;color:var(--sn-green-dark)}
+    .cta{position:relative;overflow:hidden;padding:4.5rem 0;background:linear-gradient(110deg,#092538,#0c6848);color:#fff}.cta:before{content:"";position:absolute;width:400px;height:400px;border:1px solid #ffffff20;border-radius:50%;right:-100px;top:-220px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05}.cta-content{position:relative;max-width:780px;margin:auto;text-align:center}.cta h2{font-size:clamp(2rem,4vw,3rem);line-height:1.15;color:#fff;letter-spacing:-.04em}.cta p{color:#d3e6df;line-height:1.8;margin:1rem auto 1.7rem;max-width:620px}.cta .btn-outline{color:#fff;border-color:#ffffff70}
+    .testimonial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}.testimonial-card{display:flex;flex-direction:column}.testimonial-card>p{font-size:.93rem;line-height:1.8;color:#526274;flex:1}.quote-icon{color:var(--sn-green);font-size:1.3rem;margin-bottom:1rem}.testimonial-author{display:flex;align-items:center;gap:.8rem;margin-top:1.2rem;padding-top:1rem;border-top:1px solid var(--sn-line)}.author-img{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--sn-pale);color:var(--sn-green-dark);font-weight:900;font-size:.8rem}.author-info h4{margin:0 0 .2rem;font-size:.88rem}.author-info span{font-size:.76rem;color:var(--sn-muted)}
+    footer{background:#071827;color:#d5e0e5;padding-top:4rem}footer .footer-brand>p{color:#9fb0ba;line-height:1.8}footer .footer-col h4{color:#fff}footer .footer-col a{color:#aebdc5}footer .footer-col a:hover{color:#6fe3a5}footer .footer-bottom{border-top:1px solid #ffffff1c;color:#91a3ad}
+    @media(max-width:1000px){.hero>.container{gap:2rem}.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:760px){.top-bar{padding:.65rem 1rem}.top-bar .right{display:none}.hero{padding:4.5rem 0 4rem}.hero>.container{grid-template-columns:1fr;gap:2rem}.hero h1{font-size:clamp(2.5rem,11vw,3.7rem)}.hero-visual{min-height:360px;margin-top:.5rem}.wifi-card{padding:1.5rem}.chip-one{right:0}.chip-two{left:0}.feature-grid,.testimonial-grid{grid-template-columns:1fr}.services-grid{grid-template-columns:1fr 1fr}.trust-strip .container{justify-content:flex-start}.cta{padding:3.5rem 0}}
+    @media(max-width:480px){.services-grid{grid-template-columns:1fr}.hero-actions .btn{width:100%;text-align:center}.hero-visual{min-height:330px}.floating-chip{font-size:.7rem;padding:.65rem .75rem}.wifi-stats .num{font-size:1.05rem}.top-bar .left{gap:.45rem;flex-direction:column}.top-bar .left div{font-size:.75rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <div class="mesh-bg"></div>
+
+  <div class="top-bar">
+    <div class="left">
+      <div><i class="fa-solid fa-phone"></i> +234 09039211380</div>
+      <div><i class="fa-solid fa-envelope"></i> go.smartnetwork@gmail.com</div>
+    </div>
+    <div class="right">
+      <div><i class="fa-solid fa-clock"></i> Mon - Fri: 8am - 6pm</div>
+      <div><i class="fa-solid fa-location-dot"></i> Lagos, Nigeria</div>
+    </div>
+  </div>
+
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo"><div class="logo-mark">S</div><span>STARNET</span></a>
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Open navigation menu" aria-controls="nav-menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary btn-small nav-btn">Get Connected</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div>
+          <div class="reveal" style="transition-delay:.1s"><span class="hero-badge"><i class="fa-solid fa-bolt"></i> Connectivity that moves you forward</span></div>
+          <h1 class="reveal" style="transition-delay:.2s">Reliable <span class="gradient-text">Smart WiFi</span> for Work, Business & Everyday Life</h1>
+          <p class="reveal" style="transition-delay:.3s">Stay connected with dependable internet, professionally managed WiFi and practical network solutions. Choose a plan that fits your needs and get support when you need it.</p>
+          <div class="hero-actions reveal" style="transition-delay:.4s">
+            <a href="services.html" class="btn btn-primary"><i class="fa-solid fa-layer-group" style="margin-right:.45rem"></i> Explore Plans</a>
+            <a href="contact.html" class="btn btn-outline">Talk to Our Team <i class="fa-solid fa-arrow-right" style="margin-left:.45rem"></i></a>
+          </div>
+          <div class="hero-trust reveal" style="transition-delay:.5s"><span><i class="fa-solid fa-circle-check"></i> Flexible packages</span><span><i class="fa-solid fa-circle-check"></i> Setup assistance</span><span><i class="fa-solid fa-circle-check"></i> Customer support</span></div>
+        </div>
+        <div class="hero-visual reveal" style="transition-delay:.35s">
+          <div class="hero-orbit"></div>
+          <div class="floating-chip chip-one"><i class="fa-solid fa-shield-halved"></i> Secure connection</div>
+          <div class="wifi-card">
+            <div class="wifi-card-top"><div class="wifi-icon"><i class="fa-solid fa-wifi"></i></div><span class="wifi-status">Network ready</span></div>
+            <h3>Your connection. Your way.</h3>
+            <p>Smart connectivity solutions for homes, offices and growing businesses.</p>
+            <div class="wifi-stats"><div class="stat"><span class="num"><i class="fa-solid fa-gauge-high"></i></span><span class="lbl">Internet plans</span></div><div class="stat"><span class="num"><i class="fa-solid fa-router"></i></span><span class="lbl">WiFi setup</span></div><div class="stat"><span class="num"><i class="fa-solid fa-headset"></i></span><span class="lbl">Support</span></div></div>
+          </div>
+          <div class="floating-chip chip-two"><i class="fa-solid fa-signal"></i> Stay connected</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="STARNET service highlights"><div class="container"><div class="trust-item"><i class="fa-solid fa-wifi"></i> Internet solutions</div><div class="trust-item"><i class="fa-solid fa-screwdriver-wrench"></i> Professional installation</div><div class="trust-item"><i class="fa-solid fa-shield-halved"></i> Network support</div><div class="trust-item"><i class="fa-solid fa-wallet"></i> Flexible plans</div></div></section>
+
+    <section class="features">
+      <div class="container">
+        <div class="section-header reveal"><h2>A Better Way to Stay Connected</h2><p>Practical internet and networking services designed to help you work, communicate and enjoy a smoother online experience.</p></div>
+        <div class="feature-grid">
+          <div class="feature-card reveal"><div class="feature-icon"><i class="fa-solid fa-bolt"></i></div><h3>Reliable Connectivity</h3><p>Internet solutions for everyday browsing, streaming, video calls, business applications and more.</p></div>
+          <div class="feature-card reveal"><div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div><h3>Network Protection</h3><p>Thoughtful network configuration and security practices to help protect connected devices.</p></div>
+          <div class="feature-card reveal"><div class="feature-icon"><i class="fa-solid fa-headset"></i></div><h3>Helpful Support</h3><p>Get assistance with connectivity questions, setup and troubleshooting when you need it.</p></div>
+          <div class="feature-card reveal"><div class="feature-icon"><i class="fa-solid fa-satellite-dish"></i></div><h3>WiFi Coverage</h3><p>Router placement and network setup designed around the layout and needs of your space.</p></div>
+          <div class="feature-card reveal"><div class="feature-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div><h3>Managed Installation</h3><p>Get help setting up routers, access points and the equipment needed for your connection.</p></div>
+          <div class="feature-card reveal"><div class="feature-icon"><i class="fa-solid fa-chart-line"></i></div><h3>Flexible Packages</h3><p>Explore available packages and choose an option that suits your usage and budget.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-preview">
+      <div class="container">
+        <div class="section-header reveal"><h2>Explore What We Offer</h2><p>From personal internet access to business networking, find the right service for your needs.</p></div>
+        <div class="services-grid">
+          <div class="service-card reveal"><div class="service-icon"><i class="fa-solid fa-wifi"></i></div><h3>Business & Home WiFi</h3><p>Wireless internet solutions for homes, offices, shops and shared spaces.</p><a href="services.html" class="btn btn-outline btn-small">Explore service <i class="fa-solid fa-arrow-right" style="margin-left:.35rem"></i></a></div>
+          <div class="service-card reveal"><div class="service-icon"><i class="fa-solid fa-cloud"></i></div><h3>Internet Connectivity</h3><p>Connectivity options to help you access online tools, platforms and services.</p><a href="services.html" class="btn btn-outline btn-small">Explore service <i class="fa-solid fa-arrow-right" style="margin-left:.35rem"></i></a></div>
+          <div class="service-card reveal"><div class="service-icon"><i class="fa-solid fa-lock"></i></div><h3>Network Setup & Security</h3><p>Router configuration, access management and sensible network protection.</p><a href="services.html" class="btn btn-outline btn-small">Explore service <i class="fa-solid fa-arrow-right" style="margin-left:.35rem"></i></a></div>
+          <div class="service-card reveal"><div class="service-icon"><i class="fa-solid fa-headset"></i></div><h3>Technical Support</h3><p>Assistance with installation, connection issues and basic network troubleshooting.</p><a href="services.html" class="btn btn-outline btn-small">Explore service <i class="fa-solid fa-arrow-right" style="margin-left:.35rem"></i></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta reveal"><div class="container"><div class="cta-content"><h2>Ready for a Better Connection?</h2><p>Tell us what you need. We will help you explore the available STARNET packages and connectivity solutions.</p><div class="cta-actions"><a href="services.html" class="btn btn-primary">View Available Plans</a><a href="tel:+2349039211380" class="btn btn-outline"><i class="fa-solid fa-phone" style="margin-right:.4rem"></i> Call +234 903 921 1380</a></div></div></div></section>
+
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header reveal"><h2>Why Customers Choose STARNET</h2><p>We focus on making connectivity and network support straightforward.</p></div>
+        <div class="testimonial-grid">
+          <div class="testimonial-card reveal"><div class="quote-icon"><i class="fa-solid fa-wifi"></i></div><p>Looking for a connection for your office or business? STARNET can help you explore a suitable internet and WiFi setup.</p><div class="testimonial-author"><div class="author-img"><i class="fa-solid fa-building"></i></div><div class="author-info"><h4>Business Connectivity</h4><span>Solutions for workspaces</span></div></div></div>
+          <div class="testimonial-card reveal"><div class="quote-icon"><i class="fa-solid fa-house-signal"></i></div><p>Need internet access at home or in a shared space? Ask about available packages and setup options.</p><div class="testimonial-author"><div class="author-img"><i class="fa-solid fa-house"></i></div><div class="author-info"><h4>Home & Personal WiFi</h4><span>Options for everyday use</span></div></div></div>
+          <div class="testimonial-card reveal"><div class="quote-icon"><i class="fa-solid fa-headset"></i></div><p>Need help getting connected or resolving a network issue? Reach out to our team for assistance.</p><div class="testimonial-author"><div class="author-img"><i class="fa-solid fa-comments"></i></div><div class="author-info"><h4>Customer Support</h4><span>Here to help you connect</span></div></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand reveal"><div style="display:flex;align-items:center;gap:.75rem;margin-bottom:.5rem"><div class="logo-mark">S</div><span>STARNET</span></div><p>Smart WiFi and connectivity solutions for homes and businesses. Helping you stay connected with practical plans, installation and support.</p><div class="socials"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a><a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a></div></div>
+        <div class="footer-col reveal"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="services.html">Services & Plans</a></li><li><a href="contact.html">Get Connected</a></li></ul></div>
+        <div class="footer-col reveal"><h4>Support</h4><ul><li><a href="contact.html">Contact Us</a></li><li><a href="services.html">Plans & Pricing</a></li><li><a href="contact.html">Technical Enquiries</a></li></ul></div>
+        <div class="footer-col reveal"><h4>Contact</h4><ul><li><a href="tel:+2349039211380"><i class="fa-solid fa-phone" style="margin-right:.5rem;color:var(--primary)"></i>+234 903 921 1380</a></li><li><a href="mailto:go.smartnetwork@gmail.com"><i class="fa-solid fa-envelope" style="margin-right:.5rem;color:var(--primary)"></i>go.smartnetwork@gmail.com</a></li><li>Lagos, Nigeria</li></ul></div>
+      </div>
+      <div class="footer-bottom reveal"><div>&copy; 2026 STARNET Smart WiFi. All rights reserved.</div><div><a href="contact.html" style="color:var(--primary);text-decoration:underline">Get Connected</a></div></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+  <script>
+    // Keep the mobile menu's accessible expanded state in sync with the existing toggle script.
+    (function(){const toggle=document.getElementById('mobile-toggle');const menu=document.getElementById('nav-menu');if(!toggle||!menu)return;toggle.addEventListener('click',()=>{const expanded=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!expanded));});menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>toggle.setAttribute('aria-expanded','false')));})();
+  </script>
+</body>
+</html>
