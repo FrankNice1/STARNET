@@ -914,6 +914,90 @@ footer {
   font-weight: 500;
 }
 
+.data-plans {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  background: #1f5eae;
+  border-radius: 14px;
+  color: #fff;
+  box-shadow: var(--shadow-lg);
+}
+
+.data-plans h2 {
+  margin: 0 0 0.5rem;
+  color: #0b1b33;
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.data-plans .plan-phone {
+  display: inline-block;
+  color: #0b1b33;
+  font-size: clamp(1.1rem, 3vw, 1.5rem);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.data-plans .payment-note {
+  margin: 0.25rem 0 1.25rem;
+  color: #0b1b33;
+  font-size: clamp(1rem, 3vw, 1.35rem);
+  font-weight: 800;
+}
+
+.plan-table-wrap {
+  overflow-x: auto;
+}
+
+.plan-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.plan-table th,
+.plan-table td {
+  border: 1px solid #fff;
+  padding: 0.9rem 0.65rem;
+  font-size: clamp(0.9rem, 2.5vw, 1.15rem);
+  font-weight: 800;
+  text-align: center;
+}
+
+.plan-table th {
+  background: #174b8c;
+}
+
+.plan-table td a {
+  color: #69a7ff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 900;
+}
+
+.data-plans .plan-instruction {
+  margin: 1.25rem auto 0;
+  max-width: 620px;
+  font-size: clamp(1rem, 3vw, 1.25rem);
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+@media (max-width: 600px) {
+  .data-plans {
+    padding: 1.5rem 0.75rem;
+  }
+
+  .plan-table th,
+  .plan-table td {
+    padding: 0.75rem 0.35rem;
+  }
+}
+
 /* ==========================================================================
    Contact Page
    ========================================================================== */
